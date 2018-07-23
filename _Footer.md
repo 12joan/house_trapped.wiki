@@ -1,1 +1,1 @@
-or use my irc server
+this is a footer

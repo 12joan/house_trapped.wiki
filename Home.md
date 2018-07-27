@@ -1,2 +1,4 @@
-Welcome to the house_trapped wiki!
-where we can talk
+# HoUsE TrApPeD WiKi
+installation
+invocation
+key bindings
